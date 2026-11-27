@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MediCare Premium UI — Patient + Admin Portal
 
 A local Flask + SQLite appointment booking project with two separate experiences:
@@ -61,3 +62,7 @@ SQLite database is stored in `instance/hospital.db`. On startup, the app creates
 - This is an educational/local demo, not a production medical records system.
 - It does not send real appointment confirmations or connect to a hospital scheduling system.
 - The booking slot check is a basic demo check; production deployment needs stronger concurrency handling, CSRF protection, HTTPS, rate limiting and secure secret management.
+=======
+# MEDICARE-HOSPITAL-MAAGEMENT
+Hospital Appointment and Management System
+>>>>>>> 505a3efcc3ca9fab768f7141a800d6ff50bf284c
