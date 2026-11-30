@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: medicare-hospital
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 2 --threads 4 --timeout 60 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: MEDICARE_SECRET_KEY
+        generateValue: true
+      - key: MEDICARE_ADMIN_USERNAME
+        value: admin
+      - key: MEDICARE_ADMIN_PASSWORD
+        generateValue: true
+    disk:
+      name: medicare-data
+      mountPath: /opt/render/project/src/instance
+      sizeGB: 1
